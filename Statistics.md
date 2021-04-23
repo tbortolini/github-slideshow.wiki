@@ -1,12 +1,15 @@
 **# Estatística Geral**
 
 **Termos**
+
 https://www.lesahoffman.com/PSQF6242/PSQF6242_Lecture0_Intro_Terms.pdf
 
 **Introduction to Mixed Models in R**
+
 https://m-clark.github.io/mixed-models-with-R/
 
 **Introduction to Mixed models (With dragons!)**
+
 https://ourcodingclub.github.io/2017/03/15/mixed-models.html
 
 **Revisão de modelos mistos e também exemplos de como reportar**
